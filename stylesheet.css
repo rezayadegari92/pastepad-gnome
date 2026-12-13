@@ -1,0 +1,137 @@
+/* PastePad — compact floating panel (Windows 11 style) */
+
+.myclip-panel {
+  width: 360px;
+  padding: 12px 12px 8px 12px;
+  spacing: 10px;
+  border-radius: 12px;
+  background-color: #202022;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+}
+
+/* header */
+.myclip-header {
+  spacing: 6px;
+  padding: 2px 2px 0 4px;
+}
+.myclip-title {
+  font-size: 11.5pt;
+  font-weight: 600;
+  color: #ffffff;
+}
+.myclip-clear {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 9pt;
+  color: #e6e6e6;
+  background-color: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.myclip-clear:hover {
+  background-color: rgba(255, 255, 255, 0.13);
+}
+
+/* search */
+.myclip-search {
+  padding: 5px 10px;
+  border-radius: 7px;
+  font-size: 9.5pt;
+  min-height: 0;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+.myclip-search:focus {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+.myclip-search StIcon {
+  color: #9a9a9a;
+  padding-right: 6px;
+}
+
+/* list */
+.myclip-scroll {
+  height: 360px;
+}
+.myclip-list {
+  spacing: 6px;
+  padding-right: 2px;
+}
+
+/* cards */
+.myclip-card {
+  padding: 9px 6px 6px 12px;
+  border-radius: 8px;
+  background-color: #2b2b2d;
+  border: 1.5px solid transparent;
+  transition-duration: 80ms;
+}
+.myclip-card:hover {
+  background-color: #323235;
+}
+.myclip-card:selected {
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+}
+.myclip-card-box {
+  spacing: 6px;
+}
+.myclip-content {
+  spacing: 6px;
+}
+.myclip-text {
+  font-size: 10pt;
+  color: #f0f0f0;
+}
+.myclip-image {
+  width: 280px;
+  height: 90px;
+  border-radius: 5px;
+  background-size: contain;
+  background-color: rgba(0, 0, 0, 0.25);
+}
+.myclip-time {
+  font-size: 8pt;
+  color: #8c8c8c;
+}
+
+/* small icon buttons (✕, pin) */
+.myclip-side {
+  spacing: 4px;
+}
+.myclip-icon-btn {
+  padding: 4px;
+  border-radius: 5px;
+  color: #8f8f8f;
+}
+.myclip-icon-btn:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.10);
+}
+.myclip-icon-btn.pinned {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.14);
+}
+.myclip-close:hover {
+  background-color: #c42b1c;
+}
+
+/* empty state */
+.myclip-empty {
+  padding: 80px 0;
+  spacing: 10px;
+}
+.myclip-empty-icon {
+  color: #6f6f6f;
+}
+.myclip-empty-text {
+  font-size: 9.5pt;
+  color: #8c8c8c;
+  text-align: center;
+}
+
+/* footer */
+.myclip-footer {
+  font-size: 7.5pt;
+  color: #6f6f6f;
+  padding-top: 2px;
+}

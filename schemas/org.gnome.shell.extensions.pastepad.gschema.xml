@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.pastepad" path="/org/gnome/shell/extensions/pastepad/">
+    <key name="toggle-shortcut" type="as">
+      <default><![CDATA[['<Super>v']]]></default>
+      <summary>Shortcut that opens the clipboard history</summary>
+    </key>
+    <key name="paste-on-select" type="b">
+      <default>true</default>
+      <summary>Paste automatically (Ctrl+V) after choosing an item</summary>
+    </key>
+    <key name="max-items" type="i">
+      <default>50</default>
+      <summary>How many unpinned items to keep</summary>
+    </key>
+    <key name="show-indicator" type="b">
+      <default>true</default>
+      <summary>Show an icon in the top bar</summary>
+    </key>
+  </schema>
+</schemalist>

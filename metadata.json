@@ -1,0 +1,9 @@
+{
+  "uuid": "pastepad@rezayadegari92.github.io",
+  "name": "PastePad",
+  "description": "Clipboard history for text and images, in a small Windows-style popup. Press Super+V to open.",
+  "shell-version": ["46"],
+  "settings-schema": "org.gnome.shell.extensions.pastepad",
+  "url": "https://github.com/rezayadegari92/pastepad-gnome",
+  "version": 1
+}

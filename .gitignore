@@ -1,0 +1,12 @@
+# compiled settings schema (built on install)
+schemas/gschemas.compiled
+
+# packaged builds
+*.zip
+*.shell-extension.zip
+
+# editor / OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
